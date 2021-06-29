@@ -1,0 +1,5 @@
+- Login /login
+- Signup /logout
+- User Profile /profile
+- Friend Profiles /profile/:id
+- User Giftlists /giftlists/:id
