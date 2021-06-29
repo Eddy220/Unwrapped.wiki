@@ -20,6 +20,6 @@
 - View gifts from giftlist - GET /api/gifts/:giftlistid
 
 # Friends
-- Get friendslist - GET /api/friends
+- Get friendslist - GET /api/friends/:userid
 - Add a friend to friendlist - POST /api/friends
-- Delete a friend to friendlist - DELETE /api/friends
+- Delete a friend to friendlist - DELETE /api/friends/:friendid
