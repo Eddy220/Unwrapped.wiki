@@ -1,5 +1,8 @@
-- Login /login
-- Signup /logout
-- User Profile /profile
-- Friend Profiles /profile/:id
-- User Giftlists /giftlists/:id
+- Splash page - / 
+- Login page - /login
+- Signup page - /signup
+- Home page - /home
+- Profile page - /profile
+- Friendlist page - /friends
+- Friend Profile page /friends/:id
+- Giftlist Page /profile/giftlists/:id
