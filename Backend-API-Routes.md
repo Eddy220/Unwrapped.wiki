@@ -3,6 +3,7 @@
 - Log out - DELETE /api/session
 - Sign up - POST /api/users
 - Profile - GET /api/users/me/session
+- Profile update - POST /api/users/me/session
 - User search - GET /api/users/:id
 - Friend search - GET /api/users/:id/friends
 
