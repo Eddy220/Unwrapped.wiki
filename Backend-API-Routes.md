@@ -11,10 +11,15 @@
 - Create giftlist - POST /api/giftlist
 - Read giftlist - GET /api/giftlist/:id
 - Update giftlist - PATCH /api/giftlist/:id
-- Delete a giftlist - DELETE /api/giftlist/:d
+- Delete a giftlist - DELETE /api/giftlist/:id
 
 # Gifts
-- Add a gift to giftlist - POST /api/gifts/:id
-- Remove a gift from giftlist - DELETE /api/gifts/:id
-- Update a gift from giftlist - PATCH /api/gifts/:id
-- View gifts from giftlist - GET /api/:id/gifts
+- Add a gift to giftlist - POST /api/gifts
+- Remove a gift from giftlist - DELETE /api/gifts/:giftid
+- Update a gift from giftlist - PATCH /api/gifts/:giftid 
+- View gifts from giftlist - GET /api/gifts/:giftlistid
+
+# Friends
+- Get friendslist - GET /api/friends
+- Add a friend to friendlist - POST /api/friends
+- Delete a friend to friendlist - DELETE /api/friends
