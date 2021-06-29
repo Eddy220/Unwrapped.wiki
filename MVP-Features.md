@@ -4,7 +4,7 @@
 * A logged-in user can view their gift lists [ ]
 * A logged-in user can edit a gift list name and type [ ] 
 * A logged-in user can delete a gift list [ ]
-## Gifts []
+## Gifts [ ]
 * A logged-in user can add gifts to a list
 * A logged-in user can remove gifts from a list
 * A logged-in user can check-off a gift from a list to signify purchased [ ]
