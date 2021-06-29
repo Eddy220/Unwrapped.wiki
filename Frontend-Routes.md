@@ -3,6 +3,6 @@
 - Signup page - /signup
 - Home page - /home
 - Profile page - /profile
-- Friend List page - /friends
+- Friending/FriendList page - /friends
 - Friend Profile page /friends/:id
 - Giftlist Page /profile/giftlists/:id
