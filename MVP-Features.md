@@ -7,6 +7,7 @@
 ## Gifts [ ]
 * A logged-in user can add gifts to a list
 * A logged-in user can remove gifts from a list
+* A logged-in user can update gifts from a list
 * A logged-in user can check-off a gift from a list to signify purchased [ ]
 ## Friending [ ]
 * A logged-in user can request to be friends with other users through their username [ ]
