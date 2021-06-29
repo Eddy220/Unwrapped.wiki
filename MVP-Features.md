@@ -1,4 +1,4 @@
-# MVP Features
+
 ## Gift Lists [ ]
 * A logged-in user can create a new gift list based on the event [ ] 
 * A logged-in user can view their gift lists [ ]
