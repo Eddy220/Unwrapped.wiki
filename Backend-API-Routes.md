@@ -14,7 +14,7 @@
 - Delete a giftlist - DELETE /api/giftlist/:d
 
 # Gifts
-- Add a gift to giftlist - POST /api/giftlist/:id/gifts/:id
-- Remove a gift from giftlist - DELETE /api/giftlist/:id/gifts/:id
-- Update a gift from giftlist - PATCH /api/giftlist/:id/gifts/:id
-- View gifts from giftlist - GET /api/giftlist/:id/gifts
+- Add a gift to giftlist - POST /api/gifts/:id
+- Remove a gift from giftlist - DELETE /api/gifts/:id
+- Update a gift from giftlist - PATCH /api/gifts/:id
+- View gifts from giftlist - GET /api/:id/gifts
