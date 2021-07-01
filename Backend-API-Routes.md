@@ -8,10 +8,11 @@
 - Friend search - GET /api/users/:id/friends
 
 # Lists
-- Create giftlist - POST /api/giftlist
-- Read giftlist - GET /api/giftlist/:id
-- Update giftlist - PATCH /api/giftlist/:id
-- Delete a giftlist - DELETE /api/giftlist/:id
+- Create giftlist - POST /api/giftlists
+- Read all giftlists - GET /api/giftlists/all/user/:id
+- Read one giftlist - GET /api/giftlists/one/user/:id
+- Update giftlist - PATCH /api/giftlists/:id
+- Delete a giftlist - DELETE /api/giftlists/:id
 
 # Gifts
 - Add a gift to giftlist - POST /api/gifts
