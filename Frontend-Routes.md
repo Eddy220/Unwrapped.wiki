@@ -6,3 +6,4 @@
 - Friending/FriendList page - /friends
 - Friend Profile page /friends/:id
 - Giftlist Page /profile/giftlists/:id
+- Gifts on List Page 
