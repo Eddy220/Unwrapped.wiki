@@ -5,9 +5,10 @@
 * A logged-in user can edit a gift list name and type [ ] 
 * A logged-in user can delete a gift list [ ]
 ## Gifts [ ]
-* A logged-in user can add gifts to a list
-* A logged-in user can remove gifts from a list
-* A logged-in user can update gifts from a list
+* A logged-in user can view gifts [ ]
+* A logged-in user can add gifts to a list [ ]
+* A logged-in user can remove gifts from a list [ ]
+* A logged-in user can update gifts from a list [ ]
 * A logged-in user can check-off a gift from a list to signify purchased [ ]
 ## Friending [ ]
 * A logged-in user can request to be friends with other users through their username [ ]
